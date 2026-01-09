@@ -1,0 +1,20 @@
+# Python internals
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS System files
+.DS_Store
+Thumbs.db
+
+# Data (Optional: If you don't want to commit real client data)
+data/*.csv
+!data/.gitkeep
