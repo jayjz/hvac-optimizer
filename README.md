@@ -28,4 +28,4 @@ This application serves as a **Dispatch Decision Support System (DSS)** designed
 * **Yield Analysis:** precise calculation of "Hourly Yield" (Revenue / (Job Duration + Travel Time)).
 
 ---
-*Built by Justin Coulam - MIS Graduate & HVAC Operations Specialist*
+*Built by Jay MIS Graduate & HVAC Operations Specialist*
